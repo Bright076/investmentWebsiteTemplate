@@ -59,7 +59,7 @@ nav .btn {
 
 /* Hero */
 .hero {
-  background-image: url("../images/9dc986f6bef35b54bb80eb8394542523.jpg");
+  background-image: url("./9dc986f6bef35b54bb80eb8394542523.jpg");
   background-size: cover;
   line-height: 50px;
   color: white;
@@ -79,7 +79,7 @@ nav .btn {
   font-style: italic;
 }
 .btn-primary {
-  background-image:url("./");
+  background: var(--primary);
   color: #fff;
   padding: 0.75rem 1.25rem;
   border-radius: var(--radius);
